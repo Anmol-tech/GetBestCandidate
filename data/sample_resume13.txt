@@ -1,0 +1,29 @@
+Ethan Clark
+Cybersecurity Analyst
+
+Contact:
+Email: ethan.clark@example.com
+Phone: (555) 123-7890
+Location: Dallas, TX
+
+Summary:
+Cybersecurity Analyst with 4 years of experience in vulnerability assessment, incident response, and security monitoring. Skilled in SIEM, threat hunting, and risk management.
+
+Education:
+- B.S. in Information Security, University of Texas at Dallas, 2019
+
+Experience:
+SecureTech Solutions, Cybersecurity Analyst
+Apr 2019 - Present
+- Conducted regular vulnerability scans and remediated critical findings
+- Monitored security events using Splunk and QRadar
+- Led incident response for phishing and malware incidents
+
+Skills:
+- Tools: Splunk, Wireshark, Nessus, Metasploit
+- Protocols: SSL/TLS, SSH, VPN
+- Methods: Risk Assessment, Threat Modeling
+
+Certifications:
+- Certified Information Systems Security Professional (CISSP)
+- Certified Ethical Hacker (CEH)

@@ -1,0 +1,34 @@
+Liam Wilson
+Network Engineer
+
+Contact:
+Email: liam.wilson@example.com
+Phone: (555) 012-3456
+Location: Atlanta, GA
+
+Summary:
+Network Engineer with 5 years of experience designing and maintaining enterprise LAN/WAN infrastructures. Proficient in Cisco, Juniper, and network security protocols.
+
+Education:
+- B.S. in Information Technology, Georgia Tech, 2018
+
+Experience:
+NetWorks LLC, Senior Network Engineer
+June 2019 - Present
+- Designed and implemented corporate network solutions with high availability
+- Configured routers, switches, and firewalls to secure network perimeters
+- Monitored network performance and troubleshooting connectivity issues
+
+TechConnect, Network Technician
+Jan 2018 - May 2019
+- Assisted in network installation and cabling
+- Performed routine maintenance and firmware upgrades
+
+Skills:
+- Networking: Cisco IOS, Juniper Junos, VLANs, BGP, OSPF
+- Security: VPN, IDS/IPS, ACLs
+- Tools: Wireshark, SolarWinds, Nagios
+
+Certifications:
+- Cisco Certified Network Professional (CCNP)
+- CompTIA Network+

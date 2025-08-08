@@ -1,0 +1,39 @@
+Robert Hall
+Machine Learning Engineer
+
+Contact:
+Email: robert.hall@example.com
+Phone: (555) 111-2222
+Location: Chicago, IL
+
+Summary:
+Machine Learning Engineer with 4 years of experience designing, training, and deploying ML models in production. Proficient in TensorFlow, scikit-learn, and cloud ML services.
+
+Education:
+- M.S. in Artificial Intelligence, University of Illinois, 2021
+- B.S. in Computer Science, University of Illinois, 2019
+
+Experience:
+DataMinds Inc., ML Engineer
+Aug 2021 - Present
+- Designed and trained image classification models achieving 95% accuracy
+- Deployed models as RESTful APIs on AWS SageMaker
+- Automated data pipeline creation using Apache Airflow
+
+Smart Analytics, Data Scientist
+Jun 2019 - Jul 2021
+- Developed NLP-based document classification pipeline
+- Conducted feature engineering and model evaluation
+- Presented findings to stakeholders and provided technical recommendations
+
+Skills:
+- Languages: Python, R
+- Libraries: TensorFlow, scikit-learn, Keras, Pandas
+- Tools: Docker, Kubernetes, Airflow, MLflow
+
+Projects:
+- Built fraud detection system using ensemble methods
+- Developed speech recognition prototype using deep learning
+
+Certifications:
+- Google Professional Machine Learning Engineer

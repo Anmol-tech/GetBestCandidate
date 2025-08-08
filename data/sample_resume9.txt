@@ -1,0 +1,32 @@
+Alex Thompson
+Quality Assurance Engineer
+
+Contact:
+Email: alex.thompson@example.com
+Phone: (555) 789-0123
+Location: Boston, MA
+
+Summary:
+Dedicated QA Engineer with 4 years of experience designing and executing test plans for web and mobile applications. Skilled in automated testing frameworks and performance testing.
+
+Education:
+- B.S. in Software Engineering, Northeastern University, 2018
+
+Experience:
+TechQA Corp., QA Engineer
+May 2018 - Present
+- Developed automated test suites using Selenium and Cypress
+- Conducted performance testing with JMeter, identifying bottlenecks
+- Collaborated with developers to troubleshoot and resolve defects
+
+Skills:
+- Tools: Selenium, Cypress, JMeter, Postman
+- Languages: JavaScript, Python
+- Methodologies: Agile, Test-Driven Development
+
+Projects:
+- Built regression test suite reducing manual testing time by 40%
+- Implemented continuous testing in CI/CD pipeline
+
+Certifications:
+- ISTQB Certified Tester Advanced Level

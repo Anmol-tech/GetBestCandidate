@@ -1,0 +1,34 @@
+Emily Moore
+UX Researcher
+
+Contact:
+Email: emily.moore@example.com
+Phone: (555) 333-4444
+Location: Raleigh, NC
+
+Summary:
+UX Researcher with 4 years of experience conducting user interviews, usability testing, and persona development to inform product design. Skilled in qualitative and quantitative research methods.
+
+Education:
+- M.S. in Human-Computer Interaction, Georgia Tech, 2020
+- B.A. in Psychology, University of North Carolina, 2018
+
+Experience:
+UserFirst Labs, UX Researcher
+Sep 2020 - Present
+- Planned and executed usability studies for web and mobile products
+- Analyzed user behavior data to identify pain points and opportunities
+- Collaborated with designers and product managers to prioritize features
+
+Insight UX, Research Assistant
+Jan 2018 - Aug 2020
+- Conducted user surveys and focus groups
+- Created research reports and presentations for stakeholders
+
+Skills:
+- Research Methods: Usability Testing, Interviews, Surveys, A/B Testing
+- Tools: UserTesting, Morae, Optimal Workshop, Google Analytics
+- Analysis: Affinity Mapping, Journey Mapping, Statistical Analysis
+
+Certifications:
+- Certified UX Researcher (CUXR)

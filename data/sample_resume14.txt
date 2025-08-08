@@ -1,0 +1,38 @@
+Jane Walker
+Mobile App Developer
+
+Contact:
+Email: jane.walker@example.com
+Phone: (555) 234-8901
+Location: San Diego, CA
+
+Summary:
+Mobile App Developer with 5 years of experience building iOS and Android applications using Swift, Kotlin, and React Native. Focused on performance, usability, and cross-platform consistency.
+
+Education:
+- B.S. in Software Engineering, San Diego State University, 2018
+
+Experience:
+AppMakers Co., Senior Mobile Developer
+Jul 2018 - Present
+- Developed and maintained native iOS apps in Swift and Android apps in Kotlin
+- Built cross-platform solutions with React Native, reducing code duplication by 40%
+- Implemented push notification and in-app messaging features
+
+TechHub, Mobile Developer Intern
+Jan 2018 - Jun 2018
+- Assisted in UI development and API integration for mobile apps
+- Wrote unit tests and automated UI tests using XCTest and Espresso
+
+Skills:
+- Languages: Swift, Kotlin, JavaScript
+- Frameworks: React Native, SwiftUI, Android SDK
+- Tools: Git, Jenkins, Fastlane
+
+Projects:
+- Released a fitness tracking app with real-time health data sync
+- Created a social networking app feature for live location sharing
+
+Certifications:
+- Google Associate Android Developer
+- Apple Certified iOS App Development

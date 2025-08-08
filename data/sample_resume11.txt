@@ -1,0 +1,29 @@
+Sophia Martinez
+Business Analyst
+
+Contact:
+Email: sophia.martinez@example.com
+Phone: (555) 901-2345
+Location: Seattle, WA
+
+Summary:
+Result-driven Business Analyst with 4 years of experience in requirement gathering, process improvement, and stakeholder management. Skilled at translating business needs into technical solutions.
+
+Education:
+- B.S. in Business Administration, University of Washington, 2020
+
+Experience:
+Innovate Solutions, Business Analyst
+May 2020 - Present
+- Led requirement workshops and documented business processes
+- Analyzed data to identify improvement opportunities, increasing efficiency by 20%
+- Collaborated with development team to implement new CRM features
+
+Skills:
+- Tools: Excel, SQL, Tableau, Jira
+- Methods: Agile, Waterfall, BPMN
+- Communication: Stakeholder Interviews, Documentation
+
+Projects:
+- Implemented a sales pipeline analysis dashboard
+- Streamlined order fulfillment process reducing errors by 15%

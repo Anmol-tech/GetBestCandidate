@@ -1,0 +1,44 @@
+Sarah Johnson
+Data Scientist
+
+Contact:
+Email: sarah.johnson@email.com
+Phone: (555) 123-4567
+Location: San Francisco, CA
+
+Summary:
+Experienced Data Scientist with 3 years of professional experience in machine learning, statistical analysis, and data visualization. Passionate about applying ML solutions to real-world problems and committed to staying current with the latest advancements in AI technology.
+
+Education:
+- Master of Science in Computer Science, Stanford University, 2020
+- Bachelor of Science in Mathematics, UC Berkeley, 2018
+
+Experience:
+DataTech Solutions, Data Scientist
+June 2020 - Present
+- Developed and deployed machine learning models using PyTorch and TensorFlow
+- Created NLP pipelines for text classification and sentiment analysis
+- Optimized existing algorithms resulting in 30% faster inference time
+- Collaborated with cross-functional teams to integrate ML solutions into products
+
+AI Research Lab, Research Assistant
+Jan 2019 - May 2020
+- Assisted in research on deep learning architectures for computer vision
+- Implemented experiments using PyTorch and evaluated results
+- Co-authored two research papers published in ML conferences
+
+Skills:
+- Programming: Python (TensorFlow, PyTorch, scikit-learn, pandas), SQL, R
+- Machine Learning: Classification, Regression, Clustering, Deep Learning
+- Data Processing: Feature Engineering, ETL Pipelines, Data Cleaning
+- Cloud: AWS (SageMaker, EC2, S3), Google Cloud
+- Tools: Git, Docker, Jupyter, VS Code
+
+Projects:
+- Developed a recommendation system using collaborative filtering techniques
+- Built an image recognition model for plant disease detection
+- Created a sentiment analysis tool for customer feedback analysis
+
+Certifications:
+- AWS Certified Machine Learning - Specialty
+- Deep Learning Specialization, Coursera

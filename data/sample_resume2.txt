@@ -1,0 +1,46 @@
+Alex Rodriguez
+Software Engineer
+
+Contact Information:
+Email: alex.rodriguez@email.com
+Phone: (555) 987-6543
+LinkedIn: linkedin.com/in/alexrodriguez
+Location: Austin, TX
+
+Summary:
+Full-stack software engineer with 5 years of experience building web applications and backend services. Strong focus on scalable, maintainable code and performance optimization.
+
+Education:
+- Bachelor of Science in Computer Engineering, University of Texas at Austin, 2018
+
+Work Experience:
+
+WebTech Solutions, Senior Software Engineer
+March 2021 - Present
+- Lead developer for customer-facing web application with 100,000+ daily users
+- Implemented CI/CD pipelines reducing deployment time by 50%
+- Mentored junior developers and conducted code reviews
+- Optimized database queries improving application performance by 35%
+
+CodeCraft Inc., Software Engineer
+July 2018 - February 2021
+- Developed RESTful APIs using Node.js and Express
+- Created responsive web interfaces with React and Redux
+- Collaborated with UX designers to implement user-friendly interfaces
+- Participated in agile development processes and sprint planning
+
+Technical Skills:
+- Languages: JavaScript, TypeScript, Python, Java, HTML/CSS
+- Frameworks: React, Node.js, Express, Django
+- Databases: PostgreSQL, MongoDB, Redis
+- Tools: Git, Docker, Jenkins, Webpack, npm
+- Cloud: AWS, Heroku
+
+Projects:
+- E-commerce platform with payment processing and inventory management
+- Real-time chat application using WebSockets
+- Personal finance tracker with data visualization
+
+Certifications:
+- AWS Certified Developer - Associate
+- MongoDB Certified Developer

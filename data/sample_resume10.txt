@@ -1,0 +1,33 @@
+Natalie Kim
+UX Designer
+
+Contact:
+Email: natalie.kim@example.com
+Phone: (555) 890-1234
+Location: Portland, OR
+
+Summary:
+User Experience Designer with 4 years of experience crafting intuitive interfaces and conducting user research. Skilled in wireframing, prototyping, and usability testing.
+
+Education:
+- B.A. in Graphic Design, Oregon State University, 2017
+
+Experience:
+Creative Works, UX Designer
+Aug 2019 - Present
+- Conducted user interviews and usability tests to inform design decisions
+- Created wireframes and interactive prototypes using Sketch and Figma
+- Collaborated with developers to ensure design fidelity
+
+Design Studio, Junior UX Designer
+Jun 2017 - Jul 2019
+- Assisted in user flow mapping and information architecture
+- Developed design guidelines and style guides
+
+Skills:
+- Tools: Figma, Sketch, Adobe XD
+- Methods: User Research, Wireframing, Prototyping
+
+Projects:
+- Redesigned mobile app interface increasing user satisfaction by 25%
+- Developed a design system for a multi-platform suite

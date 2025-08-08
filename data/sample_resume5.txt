@@ -1,0 +1,37 @@
+Jessica Smith
+Front-End Developer
+
+Contact:
+Email: jessica.smith@example.com
+Phone: (555) 345-6789
+Location: Austin, TX
+
+Summary:
+Creative Front-End Developer with 3 years of experience building responsive web applications using React and Vue.js. Passionate about UI/UX design and performance optimization.
+
+Education:
+- B.S. in Information Technology, University of Texas, 2021
+
+Experience:
+BrightWeb Co., Front-End Developer
+Aug 2021 - Present
+- Developed dynamic single-page applications with React and Redux
+- Collaborated with design team to implement UI/UX improvements
+- Reduced page load times by 25% through code splitting and optimization
+
+Creative Agency, Web Designer Intern
+Jan 2021 - Jul 2021
+- Created responsive wireframes and mockups
+- Assisted in front-end development tasks using HTML5, CSS3, JavaScript
+
+Skills:
+- Languages: JavaScript, TypeScript, HTML, CSS
+- Frameworks/Libraries: React, Vue.js, Bootstrap
+- Tools: Webpack, Git, Figma
+
+Projects:
+- Built a real-time dashboard for monitoring social media metrics
+- Designed and implemented a custom component library
+
+Certifications:
+- Certified JavaScript Developer

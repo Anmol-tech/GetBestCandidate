@@ -1,0 +1,37 @@
+Daniel Perez
+Data Analyst
+
+Contact:
+Email: daniel.perez@example.com
+Phone: (555) 456-7890
+Location: Chicago, IL
+
+Summary:
+Detail-oriented Data Analyst with 3 years of experience in data modeling, dashboard creation, and statistical analysis. Proficient in SQL, Power BI, and Python.
+
+Education:
+- B.S. in Statistics, University of Illinois, 2020
+
+Experience:
+Insight Analytics, Data Analyst
+July 2020 - Present
+- Developed interactive dashboards in Power BI and Tableau
+- Wrote complex SQL queries to extract and transform data
+- Conducted A/B testing and statistical analysis for product optimization
+
+ConsultCo, Data Intern
+Jan 2020 - Jun 2020
+- Assisted in data cleaning and reporting tasks
+- Prepared weekly data summaries for stakeholders
+
+Skills:
+- Tools: SQL, Python (pandas, NumPy), Power BI, Tableau
+- Statistical Analysis: Hypothesis Testing, Regression, Time Series
+- Data Processing: ETL, Data Warehousing
+
+Projects:
+- Built sales forecasting model reducing inventory shortages by 15%
+- Created customer segmentation analysis enhancing targeted marketing
+
+Certifications:
+- Microsoft Certified: Data Analyst Associate

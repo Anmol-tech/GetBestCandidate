@@ -1,0 +1,37 @@
+Thomas Green
+Cloud Architect
+
+Contact:
+Email: thomas.green@example.com
+Phone: (555) 555-1234
+Location: Phoenix, AZ
+
+Summary:
+Cloud Architect with 8 years of experience designing and implementing scalable cloud solutions on AWS and Azure. Skilled in cost optimization, security best practices, and automation.
+
+Education:
+- M.S. in Computer Science, Arizona State University, 2015
+
+Experience:
+CloudSphere Inc., Lead Cloud Architect
+Jun 2018 - Present
+- Designed multi-region AWS architectures for high-availability applications
+- Implemented Infrastructure as Code using Terraform and AWS CloudFormation
+- Optimized cloud costs by 30% through resource right-sizing and reserved instances
+- Established security baselines and compliance frameworks (CIS, SOC2)
+
+NetCloud Corp., Senior Cloud Engineer
+Jan 2016 - May 2018
+- Migrated on-premise workloads to Azure, reducing operational overhead
+- Automated deployment pipelines using Jenkins and Azure DevOps
+- Configured identity and access management with AWS IAM and Azure AD
+
+Skills:
+- Cloud Platforms: AWS, Azure, GCP
+- IaC: Terraform, CloudFormation, ARM Templates
+- Tools: Kubernetes, Docker, Ansible, Jenkins
+- Security: IAM, VPC, Subnets, Security Groups
+
+Certifications:
+- AWS Certified Solutions Architect – Professional
+- Microsoft Certified: Azure Solutions Architect Expert

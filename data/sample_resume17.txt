@@ -1,0 +1,33 @@
+Ava Johnson
+Content Strategist
+
+Contact:
+Email: ava.johnson@example.com
+Phone: (555) 222-3333
+Location: Miami, FL
+
+Summary:
+Creative Content Strategist with 5 years of experience developing content plans, managing editorial calendars, and optimizing SEO. Skilled in WordPress and content analytics.
+
+Education:
+- B.A. in Communications, University of Miami, 2018
+
+Experience:
+MediaWorks, Content Strategist
+Feb 2019 - Present
+- Developed content strategies increasing organic traffic by 45%
+- Managed a team of writers and editors to produce high-quality articles
+- Performed keyword research and SEO audits
+
+WriteRight, Editorial Assistant
+Jun 2018 - Jan 2019
+- Proofread and edited articles for clarity and tone
+- Assisted in social media content creation and scheduling
+
+Skills:
+- Platforms: WordPress, HubSpot, Medium
+- Tools: Google Analytics, SEMrush, Yoast SEO
+- Writing: SEO Copywriting, Blogging, Editing
+
+Certifications:
+- HubSpot Content Marketing Certification

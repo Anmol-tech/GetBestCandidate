@@ -1,0 +1,38 @@
+Michael Lee
+Backend Developer
+
+Contact:
+Email: michael.lee@example.com
+Phone: (555) 234-5678
+Location: Seattle, WA
+
+Summary:
+Skilled backend developer with 4 years of experience building scalable APIs and microservices using Python and Node.js. Focused on performance optimization and database design.
+
+Education:
+- B.S. in Computer Science, University of Washington, 2019
+
+Experience:
+TechWorks Inc., Backend Engineer
+July 2019 - Present
+- Designed and maintained RESTful APIs in Django and Express.js
+- Improved database query performance, reducing response times by 40%
+- Integrated third-party services and payment gateways
+
+Web Innovations, Software Developer Intern
+Jan 2019 - Jun 2019
+- Assisted in building API endpoints in Flask
+- Wrote unit and integration tests to ensure code quality
+
+Skills:
+- Languages: Python, JavaScript, SQL
+- Frameworks: Django, Flask, Express.js
+- Databases: PostgreSQL, MongoDB
+- Tools: Docker, Git, Kubernetes
+
+Projects:
+- Developed a scalable task scheduler service
+- Built a real-time chat API using WebSockets
+
+Certifications:
+- Certified Kubernetes Application Developer (CKAD)

@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+.env/
+.env.local
+.venv.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter/Notebook
+.ipynb_checkpoints/
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Streamlit
+.streamlit/
+
+# Logs and cache
+*.log
+logs/
+.cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Model/data artifacts
+models/**/cache/
+models/**/checkpoints/
+*.pt
+*.bin
+*.ckpt
+*.onnx
+
+# Zip/archives
+*.zip
+*.tar
+*.tar.gz
